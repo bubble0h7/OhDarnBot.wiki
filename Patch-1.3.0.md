@@ -1,0 +1,1 @@
+* New commands to generate random league champions based on role
